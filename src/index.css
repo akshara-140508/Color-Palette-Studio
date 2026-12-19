@@ -1,13 +1,25 @@
-body {
+
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f5f1;
+  color: #282d32;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button {
+  user-select: none;
+}
+
+::selection {
+  background: #cbdcd4;
+  color: #282d32;
 }
